@@ -1,0 +1,8 @@
+2026-12-01 10:15:32 INFO api Pedido 1001 criado
+2026-12-01 10:16:10 ERROR pagamento Timeout ao chamar gateway apos 30 segundos
+2026-12-01 10:40:02 ERROR pagamento Timeout ao chamar gateway apos 45 segundos
+2026-12-01 10:41:00 WARN api Resposta lenta em 2300 ms
+2026-12-01 11:05:44 ERROR estoque Produto 77 sem saldo
+linha quebrada sem formato
+2026-12-01 11:06:01 ERROR estoque Produto 91 sem saldo
+2026-12-01 11:07:19 INFO api Pedido 1002 criado
